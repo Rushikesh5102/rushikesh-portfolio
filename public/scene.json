@@ -1,4 +1,4 @@
-{
+﻿{
   "layers": [
     {
       "breakpoints": [],
@@ -155,7 +155,7 @@
       "heightMode": 2,
       "left": 0.5,
       "top": 0.61,
-      "src": "https://assets.unicorn.studio/images/oUAXS1USTOMY6jlGrbhcMLiL4CJ2/file_00000000de6c71f5ac06e464e67f5449_nobg_1773231676066.png",
+      "src": "https://rushikesh5102.github.io/hero-avatar.png",
       "imageNaturalSize": {
         "type": "Vec2",
         "_x": 1024,
@@ -211,7 +211,7 @@
       "heightMode": 2,
       "left": 0.48819444444444443,
       "top": 0.5679497563190541,
-      "src": "https://assets.unicorn.studio/images/oUAXS1USTOMY6jlGrbhcMLiL4CJ2/file_00000000ad7471f593d8a22230c53087_nobg_1773231704261.png",
+      "src": "https://rushikesh5102.github.io/hero-avatar.png",
       "imageNaturalSize": {
         "type": "Vec2",
         "_x": 1024,
