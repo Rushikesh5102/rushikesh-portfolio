@@ -6,18 +6,20 @@
 
 /* TITLE */
 
-.title{
+.contact .title{
     text-align:center;
     font-size:40px;
-    color:#393838;
+    color:#f2d594;
     margin-bottom:60px;
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 1.5px;
 }
 
-.title::after{
+.contact .title::after{
     content:"";
-    width:100px;
+    width:140px;
     height:3px;
-    background:#777777;
+    background: linear-gradient(90deg, transparent, #d4a94e, #9c2b23, #d4a94e, transparent);
     display:block;
     margin:15px auto;
 }
