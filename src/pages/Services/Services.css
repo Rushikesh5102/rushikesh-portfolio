@@ -1,15 +1,15 @@
 /* =========================================================
-   SERVICES — ROYAL PARCHMENT SCROLLS WITH CRIMSON WAX SEAL
+   SERVICES — OBSIDIAN-BLACK & TURNED-GOLD ROYAL SCROLLS
    ========================================================= */
 
 .services{
     margin: 80px auto;
     max-width: 1200px;
-    padding: 40px 26px;
+    padding: 40px 38px;
 }
 
 .services .title{
-    margin-bottom: 60px;
+    margin-bottom: 64px;
     font-size: 42px;
     color: #2e2e2e;
     text-align: center;
@@ -24,7 +24,7 @@
     content: "";
     width: 140px;
     height: 3px;
-    background: linear-gradient(90deg, transparent, #d4a94e, #9c2b23, #d4a94e, transparent);
+    background: linear-gradient(90deg, transparent, #c99636, #2e2e2e, #c99636, transparent);
     display: block;
     margin: 15px auto 0;
     border-radius: 2px;
@@ -34,107 +34,101 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 38px;
+    gap: 54px 66px;
 }
 
 .service-card{
     position: relative;
-    padding: 46px 32px 42px;
-    border-radius: 6px;
-    width: 310px;
+    padding: 48px 30px 44px;
+    border-radius: 2px;
+    width: 295px;
     text-align: center;
 
     background:
-      radial-gradient(circle at 20% 15%, rgba(255, 250, 232, 0.9) 0%, transparent 48%),
-      radial-gradient(circle at 85% 85%, rgba(168, 122, 62, 0.24) 0%, transparent 50%),
-      linear-gradient(165deg, #f7ebd0 0%, #ecd9ae 55%, #dfc389 100%);
+      linear-gradient(180deg,
+        rgba(0, 0, 0, 0.55) 0%,
+        rgba(46, 46, 46, 0.96) 5%,
+        #2b2b2b 18%,
+        #242424 55%,
+        #292929 88%,
+        rgba(0, 0, 0, 0.58) 100%
+      );
 
-    border-left: 2px solid rgba(139, 94, 42, 0.48);
-    border-right: 2px solid rgba(139, 94, 42, 0.48);
+    border-left: 1px solid rgba(255, 255, 255, 0.06);
+    border-right: 1px solid rgba(0, 0, 0, 0.55);
 
     box-shadow:
-      0 14px 30px rgba(0, 0, 0, 0.45),
-      inset 0 0 28px rgba(130, 86, 36, 0.22);
+      0 18px 34px rgba(0, 0, 0, 0.5),
+      inset 0 10px 16px -8px rgba(0, 0, 0, 0.72),
+      inset 0 -10px 16px -8px rgba(0, 0, 0, 0.72);
 
     transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
 }
 
-/* Top scroll roller */
-.service-card::before{
-    content: "";
-    position: absolute;
-    top: -6px;
-    left: -10px;
-    right: -10px;
-    height: 14px;
-    border-radius: 8px;
-    background: linear-gradient(
-      90deg,
-      #d4a94e 0%,
-      #f2d594 4%,
-      #6b4226 6%,
-      #9e6b3f 50%,
-      #523018 94%,
-      #f2d594 96%,
-      #b88936 100%
-    );
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
-}
-
-/* Bottom scroll roller */
+/* Top & Bottom Glossy Black Rollers with Turned Metallic Gold Finial Knobs */
+.service-card::before,
 .service-card::after{
     content: "";
     position: absolute;
-    bottom: -6px;
-    left: -10px;
-    right: -10px;
-    height: 14px;
-    border-radius: 8px;
-    background: linear-gradient(
-      90deg,
-      #b88936 0%,
-      #f2d594 4%,
-      #523018 6%,
-      #8b5a34 50%,
-      #4a2a14 94%,
-      #f2d594 96%,
-      #d4a94e 100%
-    );
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.5);
+    left: -34px;
+    right: -34px;
+    height: 28px;
+    pointer-events: none;
+    z-index: 3;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='rod' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23050505'/%3E%3Cstop offset='26%25' stop-color='%234a4a4a'/%3E%3Cstop offset='46%25' stop-color='%231b1b1b'/%3E%3Cstop offset='78%25' stop-color='%230a0a0a'/%3E%3Cstop offset='100%25' stop-color='%23000000'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='34' y='6' width='332' height='16' rx='2' fill='url(%23rod)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cdefs%3E%3CradialGradient id='orb' cx='40%25' cy='32%25' r='62%25'%3E%3Cstop offset='0%25' stop-color='%23fff6cf'/%3E%3Cstop offset='32%25' stop-color='%23e8bd5e'/%3E%3Cstop offset='68%25' stop-color='%23a6731e'/%3E%3Cstop offset='100%25' stop-color='%23593a0a'/%3E%3C/radialGradient%3E%3ClinearGradient id='collar' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%236a460f'/%3E%3Cstop offset='30%25' stop-color='%23f7df94'/%3E%3Cstop offset='65%25' stop-color='%23b58124'/%3E%3Cstop offset='100%25' stop-color='%234c3007'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='11' cy='14' r='9.5' fill='url(%23orb)'/%3E%3Crect x='19' y='9' width='4' height='10' rx='1' fill='url(%23collar)'/%3E%3Crect x='23' y='6' width='4' height='16' rx='1.5' fill='url(%23collar)'/%3E%3Crect x='27' y='9' width='4' height='10' rx='1' fill='url(%23collar)'/%3E%3Crect x='31' y='3' width='4.5' height='22' rx='2' fill='url(%23collar)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cdefs%3E%3CradialGradient id='orb2' cx='42%25' cy='32%25' r='62%25'%3E%3Cstop offset='0%25' stop-color='%23fff6cf'/%3E%3Cstop offset='32%25' stop-color='%23e8bd5e'/%3E%3Cstop offset='68%25' stop-color='%23a6731e'/%3E%3Cstop offset='100%25' stop-color='%23593a0a'/%3E%3C/radialGradient%3E%3ClinearGradient id='collar2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%236a460f'/%3E%3Cstop offset='30%25' stop-color='%23f7df94'/%3E%3Cstop offset='65%25' stop-color='%23b58124'/%3E%3Cstop offset='100%25' stop-color='%234c3007'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='0.5' y='3' width='4.5' height='22' rx='2' fill='url(%23collar2)'/%3E%3Crect x='5' y='9' width='4' height='10' rx='1' fill='url(%23collar2)'/%3E%3Crect x='9' y='6' width='4' height='16' rx='1.5' fill='url(%23collar2)'/%3E%3Crect x='13' y='9' width='4' height='10' rx='1' fill='url(%23collar2)'/%3E%3Ccircle cx='25' cy='14' r='9.5' fill='url(%23orb2)'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center center, left center, right center;
+    background-size: 100% 100%, 36px 28px, 36px 28px;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.55));
+}
+
+.service-card::before{
+    top: -14px;
+}
+
+.service-card::after{
+    bottom: -14px;
 }
 
 .service-card:hover{
     transform: translateY(-10px);
     box-shadow:
-      0 22px 42px rgba(0, 0, 0, 0.56),
-      0 0 22px rgba(212, 169, 78, 0.25),
-      inset 0 0 30px rgba(130, 86, 36, 0.24);
+      0 26px 46px rgba(0, 0, 0, 0.62),
+      0 0 22px rgba(212, 169, 78, 0.2),
+      inset 0 10px 16px -8px rgba(0, 0, 0, 0.72),
+      inset 0 -10px 16px -8px rgba(0, 0, 0, 0.72);
 }
 
-/* Crimson wax seal icon badge */
+/* Gold-rimmed dark royal icon badge */
 .service-icon{
     font-size: 28px;
     width: 68px;
     height: 68px;
     padding: 18px;
     border-radius: 50%;
-    color: #fff3d6;
-    background: radial-gradient(circle at 35% 30%, #c0392b 0%, #8b1e1e 65%, #5c1010 100%);
-    border: 2px solid #e5b960;
+    color: #f2d594;
+    background: radial-gradient(circle at 35% 30%, #3a3a3a 0%, #191919 72%, #0c0c0c 100%);
+    border: 2px solid #d4a94e;
     box-shadow:
-      0 6px 14px rgba(92, 16, 16, 0.45),
-      inset 0 2px 6px rgba(255, 220, 175, 0.25);
+      0 6px 16px rgba(0, 0, 0, 0.55),
+      inset 0 2px 6px rgba(242, 213, 148, 0.22);
     margin-bottom: 20px;
-    transition: transform 0.35s ease;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .service-card:hover .service-icon{
     transform: scale(1.1) rotate(-6deg);
+    box-shadow:
+      0 8px 20px rgba(0, 0, 0, 0.65),
+      0 0 16px rgba(212, 169, 78, 0.4);
 }
 
 .service-card h3{
     margin-bottom: 14px;
-    color: #2f1b0e;
+    color: #f2d594;
     font-family: "Rozha One", Georgia, serif;
     font-weight: 400;
     font-size: 21px;
@@ -142,7 +136,7 @@
 }
 
 .service-card p{
-    color: #4a321d;
+    color: #d6d3cd;
     line-height: 1.6;
-    font-size: 14px;
+    font-size: 13.8px;
 }
