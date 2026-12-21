@@ -5,8 +5,8 @@
 
 .project{
     margin: 70px auto;
-    max-width: 1200px;
-    padding: 30px 34px;
+    max-width: 1280px;
+    padding: 30px 42px;
 }
 
 .project .title{
@@ -34,13 +34,13 @@
 .projects-container{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 44px 36px;
+    gap: 54px 58px;
 }
 
-@media (max-width: 1024px){
+@media (max-width: 1080px){
     .projects-container{
         grid-template-columns: repeat(2, 1fr);
-        gap: 38px 30px;
+        gap: 48px 54px;
     }
 }
 
@@ -106,8 +106,8 @@
 .project-card::after{
     content: "";
     position: absolute;
-    left: -18px;
-    right: -18px;
+    left: -14px;
+    right: -14px;
     height: 28px;
     pointer-events: none;
     z-index: 4;
@@ -135,31 +135,31 @@
       drop-shadow(0 0 14px rgba(212, 169, 78, 0.18));
 }
 
-/* PROJECT UI IMAGE — soft feathered border fade into charred parchment */
+/* PROJECT UI IMAGE — full crisp visibility with subtle border feather */
 
 .project-card img{
     width: 100%;
-    height: 164px;
+    height: 172px;
     margin: 0;
     object-fit: cover;
+    object-position: top center;
     border-radius: 0;
     border: none;
     box-shadow: none;
     -webkit-mask-image:
-      linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%),
-      linear-gradient(to bottom, transparent 0%, #000 12%, #000 78%, transparent 100%);
+      linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 5%, #000 92%, transparent 100%);
     -webkit-mask-composite: source-in;
     mask-image:
-      linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%),
-      linear-gradient(to bottom, transparent 0%, #000 12%, #000 78%, transparent 100%);
+      linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 5%, #000 92%, transparent 100%);
     mask-composite: intersect;
-    opacity: 0.92;
-    transition: transform 0.4s ease, opacity 0.35s ease;
+    opacity: 1;
+    transition: transform 0.4s ease;
 }
 
 .project-card:hover img{
-    transform: scale(1.04);
-    opacity: 1;
+    transform: scale(1.03);
 }
 
 /* TEXT (antique gold & warm ivory on charred obsidian parchment) */
