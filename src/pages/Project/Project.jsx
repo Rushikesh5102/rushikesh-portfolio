@@ -2,14 +2,18 @@ import "./Project.css";
 
 import beyondteeImg from "../../assets/images/projects/beyondtee-hoodie.png";
 import govassistImg from "../../assets/images/projects/govassist-home.png";
+import ramgarhImg from "../../assets/images/projects/ramgarh-escape-ui.png";
+import hotelSunnyImg from "../../assets/images/projects/hotel-sunny-point-ui.png";
+import hrsikesaImg from "../../assets/images/projects/hrsikesa-ui.png";
 import sahikaraImg from "../../assets/images/projects/sahikara-dex.jpg";
 import avinyaImg from "../../assets/images/projects/avinya-home.png";
 import usArchitectImg from "../../assets/images/projects/us-architect-hero.png";
+import dishdashImg from "../../assets/images/projects/dishdash-ui.png";
+import pathfindingImg from "../../assets/images/projects/pathfinding-ui.png";
+import annapurnaImg from "../../assets/images/projects/annapurna-ui.png";
+import ritualsImg from "../../assets/images/projects/rituals-revels-ui.png";
 import robotImg from "../../assets/images/projects/robot-arduino.jpg";
 import saarthiImg from "../../assets/images/projects/saarthi-navisense.jpg";
-import erpImg from "../../assets/images/projects/erp-dashboard.jpg";
-import gameImg from "../../assets/images/Game Dashboard Design.jpg";
-import weatherImg from "../../assets/images/Weather Forecast Dashboard.jpg";
 
 const projects = [
   {
@@ -31,7 +35,7 @@ const projects = [
   },
   {
     title: "Ramgarh Escape — Retro Frontier Game",
-    img: gameImg,
+    img: ramgarhImg,
     desc: "2D endless frontier runner game inspired by Sholay (1975), built in Godot 4.7 for Web, Windows & signed Android APK — with 107/107 automated tests passing.",
     skills: ["Godot 4", "GDScript", "Web", "Android", "Game Dev"],
     githubUrl: "https://github.com/Rushikesh5102/Ramgarh-Escape---Retro-Frontier-Runner-Game",
@@ -40,7 +44,7 @@ const projects = [
   },
   {
     title: "Hotel Sunny Point — Pure Veg Heritage",
-    img: weatherImg,
+    img: hotelSunnyImg,
     desc: "Production hospitality platform for a heritage pure-veg restaurant (est. 1995) with dual luxury themes, tri-lingual UI (EN | मराठी | हिन्दी), and multi-tenant Supabase readiness.",
     skills: ["Next.js 15", "React 19", "TypeScript", "Tailwind", "Supabase"],
     githubUrl: "https://github.com/Rushikesh5102/Hotel-Sunny-Point",
@@ -49,7 +53,7 @@ const projects = [
   },
   {
     title: "HṚṢĪKEŚA — Sovereign Personal AI OS",
-    img: erpImg,
+    img: hrsikesaImg,
     desc: "Personal AI Operating System & autonomous workforce engineered in TypeScript with CI/CD automation, modular agent orchestration, and strict local-first principles.",
     skills: ["TypeScript", "AI Agents", "CI/CD", "Automation"],
     githubUrl: "https://github.com/Rushikesh5102/HRSIKESA-",
@@ -80,6 +84,41 @@ const projects = [
     githubUrl: "https://github.com/Rushikesh5102/US-Architect",
     liveUrl: "https://usarchitects.in",
     liveLabel: "Live Site",
+  },
+  {
+    title: "DishDash — Food Price Aggregator",
+    img: dishdashImg,
+    desc: "Full-stack food delivery aggregator and price comparison platform built with Next.js, Express, TypeScript, and MySQL — featuring interactive analytics dashboards.",
+    skills: ["Next.js", "Express", "TypeScript", "MySQL", "Analytics"],
+    githubUrl: "https://github.com/Rushikesh5102/DishDash-Food-App-Management-System",
+    liveUrl: "https://rushikesh5102.github.io/DishDash-Food-App-Management-System/",
+    liveLabel: "Live Demo",
+  },
+  {
+    title: "Pathfinding Visualizer",
+    img: pathfindingImg,
+    desc: "Interactive real-time visualizer for 8 graph pathfinding algorithms (Dijkstra, A*, BFS, DFS, Swarm & more) and 4 maze generation techniques.",
+    skills: ["Node.js", "Express", "JavaScript", "DSA", "Algorithms"],
+    githubUrl: "https://github.com/Rushikesh5102/Pathfinding-Visualizer",
+    liveUrl: null,
+  },
+  {
+    title: "Annapurna — Culinary Heritage Platform",
+    img: annapurnaImg,
+    desc: "Responsive web app celebrating traditional Indian home cooking with curated regional meals, spices, chef recipes, order tracking, and shopping cart.",
+    skills: ["HTML5", "CSS3", "JavaScript", "E-Commerce", "UI/UX"],
+    githubUrl: "https://github.com/Rushikesh5102/Annapurna",
+    liveUrl: "https://rushikesh5102.github.io/Annapurna/",
+    liveLabel: "Live Demo",
+  },
+  {
+    title: "Rituals & Revels — Event Management",
+    img: ritualsImg,
+    desc: "Responsive event management platform designed for planning, customizing, and booking traditional, corporate, festive, and casual celebrations.",
+    skills: ["HTML5", "CSS3", "Node.js", "Express", "MongoDB"],
+    githubUrl: "https://github.com/Rushikesh5102/Rituals-and-Revels",
+    liveUrl: "https://rushikesh5102.github.io/Rituals-and-Revels/Frontend/index.html",
+    liveLabel: "Live Demo",
   },
   {
     title: "Multi-Mode Obstacle Avoiding Robot",
