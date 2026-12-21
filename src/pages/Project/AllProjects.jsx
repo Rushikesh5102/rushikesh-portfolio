@@ -27,7 +27,7 @@ export default function AllProjects() {
         </div>
 
         <div className="title">
-          <h2>All Projects ({projects.length})</h2>
+          <h2>All Projects</h2>
         </div>
 
         <p className="ap-subtitle">

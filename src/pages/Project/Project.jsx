@@ -73,7 +73,7 @@ export default function Project() {
 
       <div className="view-all-wrap">
         <Link to="/projects" className="view-all-btn">
-          View All {projects.length} Projects <span className="va-arrow">→</span>
+          View All Projects <span className="va-arrow">→</span>
         </Link>
       </div>
 
