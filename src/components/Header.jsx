@@ -3,9 +3,11 @@ import { useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub, faInstagram, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { faBars, faXmark } from "@fortawesome/free-solid-svg-icons";
 
 function Header() {
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -17,6 +19,7 @@ function Header() {
 
   const handleNav = (sectionId) => (e) => {
     e.preventDefault();
+    setMenuOpen(false);
     if (sectionId === "project" && location.pathname === "/projects") {
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
@@ -224,7 +227,46 @@ function Header() {
             </a>
           </li>
         </ul>
+
+        <button
+          type="button"
+          className="mobile-menu-btn"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((prev) => !prev)}
+        >
+          <FontAwesomeIcon icon={menuOpen ? faXmark : faBars} />
+        </button>
       </div>
+
+      {menuOpen && (
+        <div className="mobile-drawer">
+          <ul className="mobile-links">
+            <li><a href="#hero" onClick={handleNav("hero")}>Home</a></li>
+            <li><a href="#about" onClick={handleNav("about")}>About</a></li>
+            <li><a href="#project" onClick={handleNav("project")}>Project</a></li>
+            <li><a href="#serv" onClick={handleNav("serv")}>Services</a></li>
+            <li><a href="#contact" onClick={handleNav("contact")}>Contact</a></li>
+          </ul>
+          <ul className="mobile-icons">
+            <li>
+              <a href="https://github.com/Rushikesh5102" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <FontAwesomeIcon icon={faGithub} />
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/rushikeshpattiwar" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <FontAwesomeIcon icon={faInstagram} />
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/rushikeshpattiwar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <FontAwesomeIcon icon={faLinkedin} />
+              </a>
+            </li>
+          </ul>
+        </div>
+      )}
     </header>
   );
 }

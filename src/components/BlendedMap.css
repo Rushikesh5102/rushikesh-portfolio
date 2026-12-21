@@ -14,7 +14,7 @@
 .blended-map-wrapper{
     position: relative;
     width: 100%;
-    height: 360px;
+    height: clamp(240px, 34vw, 360px);
     overflow: hidden;
 
     /* Feather top & bottom edges into the background */
@@ -142,4 +142,19 @@
 
 .blended-map-badge:hover .map-badge-ext{
     transform: translate(2px, -2px);
+}
+
+@media (max-width: 600px){
+    .blended-map-badge{
+        bottom: 24px;
+        padding: 8px 14px;
+        gap: 8px;
+        max-width: 92%;
+    }
+    .map-badge-text strong{
+        font-size: 11px;
+    }
+    .map-badge-text small{
+        font-size: 9.5px;
+    }
 }

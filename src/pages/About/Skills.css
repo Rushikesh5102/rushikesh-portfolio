@@ -51,3 +51,17 @@
     }
 
 }
+
+@media (max-width: 640px){
+    .skills{
+        margin-top: 64px;
+    }
+    .skills h3{
+        font-size: 24px;
+        margin-bottom: 26px;
+    }
+    .skills-track{
+        gap: 42px;
+        font-size: 40px;
+    }
+}

@@ -112,3 +112,30 @@
 .text-about strong{
     color:#111111;
 }
+
+@media (max-width: 900px){
+    .about{
+        padding: 36px 22px;
+        margin: 40px auto;
+    }
+    .title{
+        font-size: clamp(30px, 7vw, 42px);
+        margin-bottom: 42px;
+    }
+    .about-content{
+        flex-direction: column;
+        gap: 36px;
+    }
+    .photo-card{
+        width: min(300px, 82vw);
+        height: min(395px, 108vw);
+    }
+    .text-about{
+        max-width: 100%;
+    }
+    .text-about p{
+        font-size: 15.5px;
+        line-height: 1.78;
+        text-align: center;
+    }
+}

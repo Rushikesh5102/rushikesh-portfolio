@@ -41,7 +41,7 @@
     position: relative;
     padding: 48px 30px 44px;
     border-radius: 2px;
-    width: 295px;
+    width: min(295px, calc(100% - 68px));
     text-align: center;
 
     background:
@@ -139,4 +139,23 @@
     color: #d6d3cd;
     line-height: 1.6;
     font-size: 13.8px;
+}
+
+@media (max-width: 640px){
+    .services{
+        padding: 36px 18px;
+        margin: 50px auto;
+    }
+    .services .title{
+        font-size: clamp(30px, 7vw, 42px);
+        margin-bottom: 48px;
+    }
+    .services-container{
+        gap: 48px 24px;
+    }
+    .service-card::before,
+    .service-card::after{
+        left: -26px;
+        right: -26px;
+    }
 }
