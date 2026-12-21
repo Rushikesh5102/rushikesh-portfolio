@@ -148,6 +148,8 @@ export default function Project() {
       <div className="projects-container">
         {projects.map((project, index) => (
           <div className="project-card" key={index}>
+            <span className="scroll-torn-fiber" aria-hidden="true" />
+            <span className="scroll-torn-mid" aria-hidden="true" />
             <span className="scroll-torn-bg" aria-hidden="true" />
             <img src={project.img} alt={project.title} loading="lazy" />
 
