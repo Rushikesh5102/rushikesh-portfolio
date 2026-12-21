@@ -1,11 +1,19 @@
 import "./Footer.css";
-import { FaGithub, FaLinkedin, FaEnvelope, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-        <p>© 2026 <a href="https://rushikesh5102.github.io/" style={{ color: "inherit", textDecoration: "none", fontWeight: 600 }}>Rushikesh Pattiwar</a></p>
+        <p>
+          © 2026{" "}
+          <a
+            href="https://rushikesh5102.github.io/"
+            style={{ color: "inherit", textDecoration: "none" }}
+          >
+            Rushikesh Pattiwar
+          </a>
+        </p>
 
         <div className="social-icons">
           <a
@@ -23,12 +31,6 @@ function Footer() {
             aria-label="LinkedIn"
           >
             <FaLinkedin />
-          </a>
-          <a
-            href="mailto:pattiwarrushikesh5102@gmail.com"
-            aria-label="Email"
-          >
-            <FaEnvelope />
           </a>
           <a
             href="https://www.instagram.com/rushikeshpattiwar"
