@@ -14,12 +14,13 @@ body{
   min-height:100vh;
   background: radial-gradient(
     circle at center,
-    #2f2720 0%,
-    #241d17 32%,
-    #181310 68%,
-    #0b0907 100%
+    #ffffff 0%,
+    #d0d0d0 25%,
+    #9d9d9d 50%,
+    #646464 70%,
+    #292929 90%,
+    #000000 100%
   );
-  color: #f3e5c7;
   font-family: "Poppins", system-ui, sans-serif;
 }
 
