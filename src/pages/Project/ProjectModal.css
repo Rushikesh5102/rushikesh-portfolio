@@ -31,7 +31,7 @@
     max-width: 780px;
     max-height: 92vh;
     overflow-y: auto;
-    padding: 96px 86px 66px;
+    padding: 36px 48px 38px;
     isolation: isolate;
     filter: drop-shadow(0 28px 54px rgba(0, 0, 0, 0.85));
     animation: pmLiftIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
@@ -42,7 +42,7 @@
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: url("../../assets/images/scroll-black.png");
+    background-image: url("../../assets/images/scroll-body-black.png");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
@@ -196,7 +196,7 @@
 
 @media (max-width: 640px){
     .pm-dialog{
-        padding: 72px 42px 46px;
+        padding: 28px 26px 30px;
     }
     .pm-title{
         font-size: 22px;

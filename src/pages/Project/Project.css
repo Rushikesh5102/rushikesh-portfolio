@@ -50,7 +50,7 @@
         margin: 46px auto;
     }
     .project-card{
-        padding: 74px 40px 42px;
+        padding: 26px 28px 26px;
     }
     .project .title{
         font-size: clamp(30px, 7vw, 40px);
@@ -73,7 +73,7 @@
 
 .project-card{
     position: relative;
-    padding: 86px 46px 46px;
+    padding: 28px 34px 28px;
     background: transparent;
     border: none;
     overflow: visible;
@@ -89,23 +89,50 @@
     z-index: 2;
 }
 
-.project-card:hover{
-    transform: translateY(-9px) rotate(-0.4deg);
-    filter:
-      drop-shadow(0 26px 38px rgba(0, 0, 0, 0.72))
-      drop-shadow(0 0 14px rgba(212, 169, 78, 0.18));
-}
-
-/* Exact user-provided parchment scroll design recolored to obsidian-black */
+/* Wavy crumpled obsidian-black parchment body (original top/bottom cropped off) */
 .project-card > .scroll-torn-bg{
     position: absolute;
     inset: 0;
     z-index: 0;
     pointer-events: none;
-    background-image: url("../../assets/images/scroll-black.png");
+    background-image: url("../../assets/images/scroll-body-black.png");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
+}
+
+/* Glossy black lacquer rollers with turned metallic gold finial orbs (top & bottom) */
+.project-card::before,
+.project-card::after{
+    content: "";
+    position: absolute;
+    left: -18px;
+    right: -18px;
+    height: 28px;
+    pointer-events: none;
+    z-index: 4;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 28' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='rod' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23050505'/%3E%3Cstop offset='26%25' stop-color='%234a4a4a'/%3E%3Cstop offset='46%25' stop-color='%231b1b1b'/%3E%3Cstop offset='78%25' stop-color='%230a0a0a'/%3E%3Cstop offset='100%25' stop-color='%23000000'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='34' y='6' width='332' height='16' rx='2' fill='url(%23rod)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cdefs%3E%3CradialGradient id='orb' cx='40%25' cy='32%25' r='62%25'%3E%3Cstop offset='0%25' stop-color='%23fff6cf'/%3E%3Cstop offset='32%25' stop-color='%23e8bd5e'/%3E%3Cstop offset='68%25' stop-color='%23a6731e'/%3E%3Cstop offset='100%25' stop-color='%23593a0a'/%3E%3C/radialGradient%3E%3ClinearGradient id='collar' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%236a460f'/%3E%3Cstop offset='30%25' stop-color='%23f7df94'/%3E%3Cstop offset='65%25' stop-color='%23b58124'/%3E%3Cstop offset='100%25' stop-color='%234c3007'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='11' cy='14' r='9.5' fill='url(%23orb)'/%3E%3Crect x='19' y='9' width='4' height='10' rx='1' fill='url(%23collar)'/%3E%3Crect x='23' y='6' width='4' height='16' rx='1.5' fill='url(%23collar)'/%3E%3Crect x='27' y='9' width='4' height='10' rx='1' fill='url(%23collar)'/%3E%3Crect x='31' y='3' width='4.5' height='22' rx='2' fill='url(%23collar)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cdefs%3E%3CradialGradient id='orb2' cx='42%25' cy='32%25' r='62%25'%3E%3Cstop offset='0%25' stop-color='%23fff6cf'/%3E%3Cstop offset='32%25' stop-color='%23e8bd5e'/%3E%3Cstop offset='68%25' stop-color='%23a6731e'/%3E%3Cstop offset='100%25' stop-color='%23593a0a'/%3E%3C/radialGradient%3E%3ClinearGradient id='collar2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%236a460f'/%3E%3Cstop offset='30%25' stop-color='%23f7df94'/%3E%3Cstop offset='65%25' stop-color='%23b58124'/%3E%3Cstop offset='100%25' stop-color='%234c3007'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='0.5' y='3' width='4.5' height='22' rx='2' fill='url(%23collar2)'/%3E%3Crect x='5' y='9' width='4' height='10' rx='1' fill='url(%23collar2)'/%3E%3Crect x='9' y='6' width='4' height='16' rx='1.5' fill='url(%23collar2)'/%3E%3Crect x='13' y='9' width='4' height='10' rx='1' fill='url(%23collar2)'/%3E%3Ccircle cx='25' cy='14' r='9.5' fill='url(%23orb2)'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center center, left center, right center;
+    background-size: 100% 100%, 36px 28px, 36px 28px;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.55));
+}
+
+.project-card::before{
+    top: -12px;
+}
+
+.project-card::after{
+    bottom: -12px;
+}
+
+.project-card:hover{
+    transform: translateY(-9px) rotate(-0.4deg);
+    filter:
+      drop-shadow(0 26px 38px rgba(0, 0, 0, 0.72))
+      drop-shadow(0 0 14px rgba(212, 169, 78, 0.18));
 }
 
 /* PROJECT UI IMAGE — soft feathered border fade into charred parchment */
