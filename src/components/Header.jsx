@@ -24,7 +24,7 @@ function Header() {
     return (
         <header className={scrolled ? "header scroll" : "header"}>
             <div className="logo">
-                <h1><span>R</span>ushikesh</h1>
+                <h1><a href="https://rushikesh5102.github.io/" style={{ color: "inherit", textDecoration: "none" }}><span>R</span>ushikesh</a></h1>
             </div>
 
             <ul className="links">
