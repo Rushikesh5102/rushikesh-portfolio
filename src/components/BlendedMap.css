@@ -1,0 +1,159 @@
+/* =========================================================
+   BLENDED ANTIQUE-NIGHT MAP (PUNE, INDIA)
+   Seamless dissolve into the obsidian-bronze background
+   ========================================================= */
+
+.blended-map-section{
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.blended-map-wrapper{
+    position: relative;
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+
+    /* Feather top & bottom edges into the background */
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.92) 22%,
+      rgba(0, 0, 0, 0.95) 78%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.92) 22%,
+      rgba(0, 0, 0, 0.95) 78%,
+      transparent 100%
+    );
+}
+
+.blended-map-frame{
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+
+    /* Warm obsidian / antique cartographer tint */
+    filter:
+      grayscale(100%)
+      invert(94%)
+      sepia(24%)
+      hue-rotate(6deg)
+      saturate(85%)
+      brightness(76%)
+      contrast(104%);
+    opacity: 0.72;
+    transition: opacity 0.45s ease, filter 0.45s ease;
+}
+
+.blended-map-wrapper:hover .blended-map-frame{
+    opacity: 0.9;
+    filter:
+      grayscale(88%)
+      invert(92%)
+      sepia(28%)
+      hue-rotate(6deg)
+      saturate(110%)
+      brightness(86%)
+      contrast(108%);
+}
+
+/* Soft radial + edge vignette overlay matching body radial gradient */
+.blended-map-vignette{
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at center, rgba(24, 19, 16, 0.08) 28%, rgba(16, 12, 10, 0.82) 100%),
+      linear-gradient(to bottom, rgba(24, 19, 16, 0.65) 0%, transparent 26%, transparent 74%, rgba(11, 9, 7, 0.92) 100%);
+}
+
+/* Floating antique-gold location pill */
+.blended-map-badge{
+    position: absolute;
+    left: 50%;
+    bottom: 40px;
+    transform: translateX(-50%);
+    z-index: 3;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+
+    background: rgba(19, 15, 12, 0.82);
+    backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(212, 169, 78, 0.55);
+    color: #f3e5c7;
+
+    box-shadow:
+      0 10px 26px rgba(0, 0, 0, 0.55),
+      0 0 18px rgba(212, 169, 78, 0.14);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blended-map-badge:hover{
+    transform: translateX(-50%) translateY(-3px);
+    border-color: #f2d594;
+    box-shadow:
+      0 14px 32px rgba(0, 0, 0, 0.65),
+      0 0 24px rgba(212, 169, 78, 0.3);
+}
+
+.map-badge-dot{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #c0392b;
+    box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.65);
+    animation: mapPulse 2.2s infinite;
+}
+
+@keyframes mapPulse{
+    0%   { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.65); }
+    70%  { box-shadow: 0 0 0 10px rgba(192, 57, 43, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0); }
+}
+
+.map-badge-pin{
+    color: #e5b960;
+    font-size: 16px;
+}
+
+.map-badge-text{
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.map-badge-text strong{
+    font-size: 13px;
+    color: #f6e7c4;
+    letter-spacing: 0.3px;
+}
+
+.map-badge-text small{
+    font-size: 10.5px;
+    color: #c5b38f;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.map-badge-ext{
+    font-size: 11px;
+    color: #e5b960;
+    margin-left: 4px;
+    transition: transform 0.25s ease;
+}
+
+.blended-map-badge:hover .map-badge-ext{
+    transform: translate(2px, -2px);
+}

@@ -1,8 +1,9 @@
 .footer{
-    margin-top:80px;
-    padding:20px 0;
-    background:#111;
-    color:#aaa;
+    margin-top:0;
+    padding:24px 28px;
+    background:#0b0907;
+    border-top: 1px solid rgba(212, 169, 78, 0.25);
+    color:#c9b898;
 }
 
 /* layout */
