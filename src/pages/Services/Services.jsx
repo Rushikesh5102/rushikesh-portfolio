@@ -1,40 +1,89 @@
-import "./Services.css"
-import { FaCode, FaBrain, FaMicrochip } from "react-icons/fa";
+import "./Services.css";
+import { FaCode, FaBrain, FaMicrochip, FaCloud } from "react-icons/fa";
 
-function Services(){
+const expertiseCategories = [
+  {
+    icon: <FaCode className="service-icon" />,
+    title: "Software & Web Development",
+    items: [
+      "React",
+      "Next.js",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "Supabase",
+      "Prisma",
+    ],
+  },
+  {
+    icon: <FaBrain className="service-icon" />,
+    title: "AI & Intelligent Systems",
+    items: [
+      "Artificial Intelligence",
+      "AI Agents",
+      "RAG",
+      "Semantic Search",
+      "Vector Search",
+      "FAISS",
+      "Intelligent Automation",
+    ],
+  },
+  {
+    icon: <FaMicrochip className="service-icon" />,
+    title: "Robotics & Embedded Systems",
+    items: [
+      "Arduino",
+      "Embedded Systems",
+      "IoT",
+      "Robotics",
+      "Sensors",
+      "Microcontrollers",
+      "Motor Controllers",
+      "Electrical Systems",
+    ],
+  },
+  {
+    icon: <FaCloud className="service-icon" />,
+    title: "Cloud, Infrastructure & Emerging Tech",
+    items: [
+      "Cloud Computing",
+      "Git & GitHub",
+      "CI/CD Concepts",
+      "Web3",
+      "Blockchain",
+      "DEX Research",
+      "AR / VR / MR",
+    ],
+  },
+];
 
-  return(
-    <div className="services" id="serv">
-
+function Services() {
+  return (
+    <section className="services" id="serv" aria-labelledby="expertise-heading">
       <div className="title">
-        <h2>Services</h2>
+        <h2 id="expertise-heading">Technical Expertise</h2>
       </div>
 
       <div className="services-container">
-
-        <div className="service-card">
-          <FaCode className="service-icon"/>
-          <h3>Software & Web Development</h3>
-          <p>Building full-stack web applications, scalable backends, and responsive interfaces using React, Next.js, Node.js, Python, and modern APIs.</p>
-        </div>
-
-        <div className="service-card">
-          <FaBrain className="service-icon"/>
-          <h3>AI & Intelligent Systems</h3>
-          <p>Developing AI-assisted applications, AI agents, semantic search systems, vector search (FAISS), and intelligent automation workflows.</p>
-        </div>
-
-        <div className="service-card">
-          <FaMicrochip className="service-icon"/>
-          <h3>Robotics & Embedded Systems</h3>
-          <p>Engineering IoT and Arduino solutions combining sensor-based navigation, hardware automation, microcontrollers, and electrical systems.</p>
-        </div>
-
+        {expertiseCategories.map((cat) => (
+          <article className="service-card" key={cat.title}>
+            {cat.icon}
+            <h3>{cat.title}</h3>
+            <div className="service-tags">
+              {cat.items.map((item) => (
+                <span key={item}>{item}</span>
+              ))}
+            </div>
+          </article>
+        ))}
       </div>
-
-    </div>
-  )
-
+    </section>
+  );
 }
 
 export default Services;

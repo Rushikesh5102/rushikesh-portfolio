@@ -53,7 +53,7 @@ function Header() {
         <li><a href="#hero" onClick={handleNav("hero")}>Home</a></li>
         <li><a href="#about" onClick={handleNav("about")}>About</a></li>
         <li><a href="#project" onClick={handleNav("project")}>Project</a></li>
-        <li><a href="#serv" onClick={handleNav("serv")}>Services</a></li>
+        <li><a href="#serv" onClick={handleNav("serv")}>Expertise</a></li>
         <li><a href="#contact" onClick={handleNav("contact")}>Contact</a></li>
       </ul>
 
@@ -106,7 +106,7 @@ function Header() {
             <li><a href="#hero" onClick={handleNav("hero")}>Home</a></li>
             <li><a href="#about" onClick={handleNav("about")}>About</a></li>
             <li><a href="#project" onClick={handleNav("project")}>Project</a></li>
-            <li><a href="#serv" onClick={handleNav("serv")}>Services</a></li>
+            <li><a href="#serv" onClick={handleNav("serv")}>Expertise</a></li>
             <li><a href="#contact" onClick={handleNav("contact")}>Contact</a></li>
           </ul>
           <ul className="mobile-icons">

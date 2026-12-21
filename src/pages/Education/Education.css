@@ -1,0 +1,129 @@
+.education{
+    margin: 76px auto;
+    max-width: 1080px;
+    padding: 36px 26px;
+    scroll-margin-top: 110px;
+}
+
+.edu-timeline{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-left: 34px;
+}
+
+/* Vertical antique-gold timeline spine */
+.edu-timeline::before{
+    content: "";
+    position: absolute;
+    left: 16px;
+    top: 12px;
+    bottom: 12px;
+    width: 2px;
+    background: linear-gradient(
+      to bottom,
+      rgba(212, 169, 78, 0.2),
+      #c99636 20%,
+      #c99636 80%,
+      rgba(212, 169, 78, 0.2)
+    );
+}
+
+.edu-card{
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px 26px;
+    background: linear-gradient(155deg, #23211e 0%, #191715 100%);
+    border: 1px solid rgba(212, 169, 78, 0.3);
+    border-radius: 10px;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+    transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.edu-card:hover{
+    transform: translateY(-4px);
+    border-color: rgba(242, 213, 148, 0.65);
+}
+
+.edu-marker{
+    position: absolute;
+    left: -52px;
+    top: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #171513;
+    color: #f2d594;
+    border: 2px solid #c99636;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.edu-body{
+    flex: 1;
+}
+
+.edu-period{
+    display: inline-block;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f2d594;
+    margin-bottom: 6px;
+}
+
+.edu-body h3{
+    font-family: "Rozha One", Georgia, serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #f6e7c4;
+    margin: 0 0 4px;
+    letter-spacing: 0.4px;
+}
+
+.edu-body h4{
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #dfd8ca;
+    margin: 0 0 6px;
+}
+
+.edu-body p{
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #c2bbb0;
+    margin: 0;
+}
+
+@media (max-width: 640px){
+    .education{
+        padding: 30px 18px;
+        margin: 48px auto;
+    }
+    .edu-timeline{
+        padding-left: 24px;
+    }
+    .edu-timeline::before{
+        left: 10px;
+    }
+    .edu-marker{
+        left: -38px;
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+    .edu-card{
+        padding: 18px 18px;
+    }
+    .edu-body h3{
+        font-size: 19px;
+    }
+}
