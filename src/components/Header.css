@@ -9,6 +9,7 @@ html{
     scroll-padding-top: 110px;
 }
 
+/* ORIGINAL BLACK-GREY-WHITE RADIAL GRADIENT BACKGROUND */
 body{
   margin:0;
   min-height:100vh;
@@ -25,164 +26,107 @@ body{
 }
 
 /* =========================================================
-   HORIZONTAL INDIAN TALWAR (BLADE) NAVBAR
-   Hilt (left) -> Forged Steel Blade (center) -> Point (right)
+   MARATHA / BHAVANI TALWAR HORIZONTAL NAVBAR
    ========================================================= */
 
 .header{
     position: fixed;
-    top: 18px;
+    top: 14px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 1000;
-    width: 88%;
-    max-width: 1220px;
-    padding: 12px 46px 12px 34px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    /* Forged Damascus steel & obsidian blade */
-    background:
-      linear-gradient(180deg,
-        rgba(229, 236, 245, 0.22) 0%,
-        rgba(38, 42, 50, 0.88) 18%,
-        rgba(20, 22, 27, 0.94) 55%,
-        rgba(56, 62, 74, 0.9) 88%,
-        rgba(218, 178, 96, 0.55) 100%
-      );
-    backdrop-filter: blur(14px);
-
-    /* Sharp talwar taper at the right tip */
-    clip-path: polygon(
-      0 0,
-      95.5% 0,
-      100% 50%,
-      95.5% 100%,
-      0 100%
-    );
-
-    border-top: 2px solid rgba(235, 242, 250, 0.42);
-    border-bottom: 2px solid rgba(212, 169, 78, 0.62);
-    border-left: 8px solid #b88936; /* Antique brass hilt collar */
-
-    box-shadow:
-      0 10px 30px rgba(0, 0, 0, 0.55),
-      inset 0 1px 0 rgba(255, 255, 255, 0.25),
-      inset 0 -2px 6px rgba(212, 169, 78, 0.18);
-
-    overflow: hidden;
-    transition: all 0.4s ease;
+    width: 92%;
+    max-width: 1260px;
+    height: 82px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.45));
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-/* Antique brass crossguard accent line behind the logo */
-.header::before{
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    width: 195px;
-    background: linear-gradient(90deg,
-      rgba(184, 137, 54, 0.34) 0%,
-      rgba(184, 137, 54, 0.12) 72%,
-      rgba(212, 169, 78, 0.55) 95%,
-      transparent 100%
-    );
-    border-right: 2px solid rgba(229, 185, 96, 0.55);
-    pointer-events: none;
+.header.scroll{
+    filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.65));
 }
 
-/* Anime katana / talwar steel glint sweep on hover */
-.header::after{
-    content: "";
+/* Full-width inline SVG talwar shape */
+.talwar-svg{
     position: absolute;
-    top: 0;
-    left: -35%;
-    width: 28%;
+    inset: 0;
+    width: 100%;
     height: 100%;
-    background: linear-gradient(
-      115deg,
-      transparent 0%,
-      rgba(255, 245, 214, 0.22) 45%,
-      rgba(255, 255, 255, 0.42) 50%,
-      rgba(229, 185, 96, 0.18) 55%,
-      transparent 100%
-    );
-    transform: skewX(-22deg);
     pointer-events: none;
+    z-index: 1;
+}
+
+/* Anime steel glint sweep along blade on hover */
+.talwar-glint-bar{
     opacity: 0;
 }
 
-.header:hover::after{
+.header:hover .talwar-glint-bar{
     opacity: 1;
-    animation: talwarGlint 1.15s ease-out forwards;
+    animation: talwarSweep 1.1s ease-out forwards;
 }
 
-@keyframes talwarGlint{
-    0%   { left: -35%; }
-    100% { left: 118%; }
+@keyframes talwarSweep{
+    0%   { transform: translateX(-220px) skewX(-22deg); }
+    100% { transform: translateX(1550px) skewX(-22deg); }
 }
 
-/* Scrolled state: darker forged edge */
-.header.scroll{
-    background:
-      linear-gradient(180deg,
-        rgba(229, 236, 245, 0.18) 0%,
-        rgba(20, 22, 26, 0.96) 22%,
-        rgba(12, 13, 16, 0.98) 65%,
-        rgba(44, 48, 56, 0.96) 100%
-      );
-    box-shadow:
-      0 14px 36px rgba(0, 0, 0, 0.72),
-      0 0 18px rgba(212, 169, 78, 0.16);
-}
-
-/* LOGO (seated on the Talwar hilt) */
-
-.logo{
+/* Content row aligned inside hilt & curved blade */
+.talwar-inner{
     position: relative;
     z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 11% 4px 3.6%;
+}
+
+/* LOGO seated inside the ornate gold hilt */
+.logo{
+    width: 15.5%;
+    min-width: 130px;
+    text-align: center;
 }
 
 .logo h1{
     color: #f6e7c4;
-    letter-spacing: 2px;
-    font-size: 26px;
+    letter-spacing: 1.5px;
+    font-size: 23px;
     font-weight: 400;
     font-family: "Rozha One", Georgia, serif;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
 }
 
 .logo h1 span{
     color: #e5b960;
-    text-shadow: 0 0 12px rgba(229, 185, 96, 0.55);
+    text-shadow: 0 0 10px rgba(229, 185, 96, 0.55);
 }
 
-/* LINKS (engraved along the steel blade) */
-
+/* LINKS engraved along the curved steel blade */
 ul{
     display: flex;
     list-style: none;
     gap: 28px;
-    position: relative;
-    z-index: 2;
 }
 
 .links li a{
     position: relative;
     text-decoration: none;
-    color: #e8e2d5;
+    color: #f2ece0;
     font-family: "Cinzel", Georgia, serif;
-    font-size: 14.5px;
+    font-size: 14px;
     font-weight: 600;
     letter-spacing: 1.2px;
     padding: 4px 2px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
     transition: color 0.3s ease, text-shadow 0.3s ease;
 }
 
-/* Gold slash underline draw */
 .links li a::after{
     content: "";
     position: absolute;
@@ -196,37 +140,34 @@ ul{
 }
 
 .links li a:hover{
-    color: #f3d285;
-    text-shadow: 0 0 10px rgba(229, 185, 96, 0.65);
+    color: #f5dc93;
+    text-shadow: 0 0 10px rgba(229, 185, 96, 0.75);
 }
 
 .links li a:hover::after{
     width: 100%;
 }
 
-/* SOCIAL ICONS (engraved near blade tip) */
-
+/* ICONS near the tapered tip of the blade */
 .icons{
     display: flex;
-    gap: 16px;
-    padding-right: 12px;
-    position: relative;
-    z-index: 2;
+    gap: 15px;
 }
 
 .icons li{
-    font-size: 20px;
+    font-size: 19px;
 }
 
 .icons li a{
     display: inline-flex;
     text-decoration: none;
-    color: #e5dcc9;
+    color: #f2ece0;
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.8));
     transition: transform 0.25s ease, color 0.25s ease, filter 0.25s ease;
 }
 
 .icons li a:hover{
-    color: #f3d285;
+    color: #f5dc93;
     transform: translateY(-2px) scale(1.18);
-    filter: drop-shadow(0 0 8px rgba(229, 185, 96, 0.7));
+    filter: drop-shadow(0 0 8px rgba(229, 185, 96, 0.8));
 }
