@@ -5,7 +5,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-        <p>© 2026 <a href="https://rushikesh5102.github.io/" style={{ color: "inherit", textDecoration: "none", fontWeight: 600 }}>Rushikesh Pattiwar</a> · Built in Pune, India</p>
+        <p>© 2026 <a href="https://rushikesh5102.github.io/" style={{ color: "inherit", textDecoration: "none", fontWeight: 600 }}>Rushikesh Pattiwar</a></p>
 
         <div className="social-icons">
           <a
