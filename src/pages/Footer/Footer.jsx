@@ -8,7 +8,7 @@ function Footer() {
         <p>
           © 2026{" "}
           <a
-            href="https://rushikesh5102.github.io/"
+            href="https://rushikesh5102.github.io/rushikesh-portfolio/"
             style={{ color: "inherit", textDecoration: "none" }}
           >
             Rushikesh Pattiwar

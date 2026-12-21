@@ -41,7 +41,7 @@ function Header() {
       <div className="logo">
         <h1>
           <a
-            href="https://rushikesh5102.github.io/"
+            href="https://rushikesh5102.github.io/rushikesh-portfolio/"
             style={{ color: "inherit", textDecoration: "none" }}
           >
             <span>R</span>ushikesh
