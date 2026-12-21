@@ -1,7 +1,6 @@
 /* =========================================================
-   ROAD-LINE ONLY BLENDED MAP (PUNE, INDIA)
-   Plains/terrain dissolve transparently into the page background
-   via mix-blend-mode: multiply — only roads, lines & labels remain
+   BLENDED ANTIQUE-NIGHT MAP (PUNE, INDIA)
+   Seamless dissolve into the obsidian-bronze background
    ========================================================= */
 
 .blended-map-section{
@@ -10,29 +9,27 @@
     margin-top: 20px;
     padding: 0;
     overflow: hidden;
-    background: transparent;
 }
 
 .blended-map-wrapper{
     position: relative;
     width: 100%;
-    height: clamp(260px, 36vw, 390px);
+    height: clamp(240px, 34vw, 360px);
     overflow: hidden;
-    background: transparent;
 
-    /* Feather top & bottom edges seamlessly */
+    /* Feather top & bottom edges into the background */
     -webkit-mask-image: linear-gradient(
       to bottom,
       transparent 0%,
-      rgba(0, 0, 0, 0.95) 18%,
-      rgba(0, 0, 0, 0.95) 82%,
+      rgba(0, 0, 0, 0.92) 22%,
+      rgba(0, 0, 0, 0.95) 78%,
       transparent 100%
     );
     mask-image: linear-gradient(
       to bottom,
       transparent 0%,
-      rgba(0, 0, 0, 0.95) 18%,
-      rgba(0, 0, 0, 0.95) 82%,
+      rgba(0, 0, 0, 0.92) 22%,
+      rgba(0, 0, 0, 0.95) 78%,
       transparent 100%
     );
 }
@@ -43,35 +40,31 @@
     border: 0;
     display: block;
 
-    /*
-      Push light plains/parks/mountains straight to pure white (#fff)
-      so mix-blend-mode: multiply makes them 100% invisible on the page
-      gradient, while keeping roads, borders, grid lines & labels crisp!
-    */
-    filter: grayscale(100%) contrast(210%) brightness(122%);
-    mix-blend-mode: multiply;
-    opacity: 0.72;
-    transition: opacity 0.4s ease, filter 0.4s ease;
+    /* Monochrome slate-grey blend matching the black-grey-white background */
+    filter: grayscale(100%) contrast(105%) brightness(96%);
+    opacity: 0.42;
+    transition: opacity 0.45s ease, filter 0.45s ease;
 }
 
 .blended-map-wrapper:hover .blended-map-frame{
-    opacity: 0.95;
-    filter: grayscale(100%) contrast(230%) brightness(118%);
+    opacity: 0.68;
+    filter: grayscale(70%) contrast(108%) brightness(100%);
 }
 
-/* Remove dark veil so the original page radial gradient stays pure */
+/* Soft edge dissolve matching the original radial gradient */
 .blended-map-vignette{
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: transparent;
+    background:
+      radial-gradient(ellipse at center, transparent 35%, rgba(0, 0, 0, 0.42) 100%);
 }
 
 /* Floating antique-gold location pill */
 .blended-map-badge{
     position: absolute;
     left: 50%;
-    bottom: 36px;
+    bottom: 40px;
     transform: translateX(-50%);
     z-index: 3;
 
@@ -82,14 +75,14 @@
     border-radius: 999px;
     text-decoration: none;
 
-    background: rgba(19, 15, 12, 0.86);
+    background: rgba(19, 15, 12, 0.82);
     backdrop-filter: blur(10px);
-    border: 1.5px solid rgba(212, 169, 78, 0.6);
+    border: 1.5px solid rgba(212, 169, 78, 0.55);
     color: #f3e5c7;
 
     box-shadow:
-      0 10px 26px rgba(0, 0, 0, 0.52),
-      0 0 18px rgba(212, 169, 78, 0.16);
+      0 10px 26px rgba(0, 0, 0, 0.55),
+      0 0 18px rgba(212, 169, 78, 0.14);
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -98,7 +91,7 @@
     border-color: #f2d594;
     box-shadow:
       0 14px 32px rgba(0, 0, 0, 0.65),
-      0 0 24px rgba(212, 169, 78, 0.32);
+      0 0 24px rgba(212, 169, 78, 0.3);
 }
 
 .map-badge-dot{
