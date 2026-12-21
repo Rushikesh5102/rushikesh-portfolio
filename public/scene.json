@@ -199,7 +199,7 @@
                        "heightMode":  2,
                        "left":  0.5,
                        "top":  0.62,
-                       "src":  "https://rushikesh5102.github.io/hero-avatar.png",
+                       "src":  "https://rushikesh5102.github.io/hero-avatar.png?v=2",
                        "imageNaturalSize":  {
                                                 "type":  "Vec2",
                                                 "_x":  1024,
@@ -265,7 +265,7 @@
                        "heightMode":  2,
                        "left":  0.5,
                        "top":  0.62,
-                       "src":  "https://rushikesh5102.github.io/hero-warrior.png",
+                       "src":  "https://rushikesh5102.github.io/hero-warrior.png?v=2",
                        "imageNaturalSize":  {
                                                 "type":  "Vec2",
                                                 "_x":  1024,
