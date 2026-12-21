@@ -66,8 +66,6 @@ export default function AllProjects() {
                 }
               }}
             >
-              <span className="scroll-torn-fiber" aria-hidden="true" />
-              <span className="scroll-torn-mid" aria-hidden="true" />
               <span className="scroll-torn-bg" aria-hidden="true" />
 
               <img src={project.img} alt={project.title} loading="lazy" />

@@ -27,7 +27,6 @@ export default function ProjectModal({ project, onClose }) {
       onClick={onClose}
     >
       <div className="pm-dialog" onClick={(e) => e.stopPropagation()}>
-        <span className="pm-torn-fiber" aria-hidden="true" />
         <span className="pm-torn-bg" aria-hidden="true" />
 
         <button
