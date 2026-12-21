@@ -1,16 +1,37 @@
 import "./Header.css";
 import { useState, useEffect } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub, faInstagram, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 function Header() {
   const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const handleNav = (sectionId) => (e) => {
+    e.preventDefault();
+    if (sectionId === "project" && location.pathname === "/projects") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    const scrollToEl = () => {
+      const el = document.getElementById(sectionId);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    };
+    if (location.pathname !== "/") {
+      navigate("/");
+      setTimeout(scrollToEl, 120);
+    } else {
+      scrollToEl();
+    }
+  };
 
   return (
     <header className={scrolled ? "header scroll" : "header"}>
@@ -164,11 +185,11 @@ function Header() {
         </div>
 
         <ul className="links">
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#project">Project</a></li>
-          <li><a href="#serv">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#hero" onClick={handleNav("hero")}>Home</a></li>
+          <li><a href="#about" onClick={handleNav("about")}>About</a></li>
+          <li><a href="#project" onClick={handleNav("project")}>Project</a></li>
+          <li><a href="#serv" onClick={handleNav("serv")}>Services</a></li>
+          <li><a href="#contact" onClick={handleNav("contact")}>Contact</a></li>
         </ul>
 
         <ul className="icons">
