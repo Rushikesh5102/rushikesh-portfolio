@@ -23,7 +23,6 @@ export default function BlendedMap() {
           rel="noopener noreferrer"
           className="blended-map-badge"
         >
-          <span className="map-badge-dot" aria-hidden="true" />
           <FaMapMarkerAlt className="map-badge-pin" />
           <span className="map-badge-text">
             <strong>Pune, Maharashtra, India</strong>
